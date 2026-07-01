@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Descomplicado e Interativo do TMO</title>
+    <!-- Tailwind CSS para estilização rápida e moderna -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para ícones expressivos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+        }
+        .bg-pattern {
+            background-color: #fdfaf9;
+            background-image: radial-gradient(#fecdd3 0.8px, transparent 0.8px), radial-gradient(#fecdd3 0.8px, #fdfaf9 0.8px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+        /* Efeito de transição suave */
+        .transition-all-300 {
+            transition: all 0.3s ease-in-out;
+        }
+        /* Animação para flutuar elementos */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        /* Animação para pulso de sangue */
+        @keyframes pulse-blood {
+            0%, 100% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.08); opacity: 1; }
+        }
+        .animate-pulse-blood {
+            animation: pulse-blood 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-pattern text-slate-800 min-h-screen">
+
+    <!-- Header Principal -->
+    <header class="bg-white border-b border-rose-100 shadow-sm sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-rose-500 rounded-full flex items-center justify-center text-white text-2xl shadow-lg shadow-rose-200 animate-pulse-blood">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold text-rose-600 tracking-tight">TMO Descomplicado</h1>
+                    <p class="text-xs text-slate-500 font-medium">O guia definitivo que salva vidas sem mistérios</p>
+                </div>
+            </div>
+            <nav class="flex gap-2 sm:gap-4 overflow-x-auto w-full sm:w-auto pb-1 sm:pb-0">
+                <a href="#anatomia" class="px-3 py-1.5 text-sm font-semibold rounded-full bg-rose-50 text-rose-600 hover:bg-rose-100 transition-all-300 whitespace-nowrap">1. O Grande Mito</a>
+                <a href="#redome" class="px-3 py-1.5 text-sm font-semibold rounded-full bg-rose-50 text-rose-600 hover:bg-rose-100 transition-all-300 whitespace-nowrap">2. Cadastro</a>
+                <a href="#coleta" class="px-3 py-1.5 text-sm font-semibold rounded-full bg-rose-50 text-rose-600 hover:bg-rose-100 transition-all-300 whitespace-nowrap">3. Coleta</a>
+                <a href="#compatibilidade" class="px-3 py-1.5 text-sm font-semibold rounded-full bg-rose-50 text-rose-600 hover:bg-rose-100 transition-all-300 whitespace-nowrap">4. Compatibilidade</a>
+                <a href="#transplante" class="px-3 py-1.5 text-sm font-semibold rounded-full bg-rose-50 text-rose-600 hover:bg-rose-100 transition-all-300 whitespace-nowrap">5. Transplante</a>
+                <a href="#quiz" class="px-3 py-1.5 text-sm font-semibold rounded-full bg-amber-100 text-amber-700 hover:bg-amber-200 transition-all-300 whitespace-nowrap"><i class="fa-solid fa-gamepad mr-1"></i>Quiz</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8 space-y-12">
+
+        <!-- Banner de Boas-Vindas com humor leve -->
+        <section class="bg-gradient-to-r from-rose-500 to-pink-600 rounded-3xl p-6 sm:p-10 text-white shadow-xl shadow-rose-100 relative overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 opacity-10 text-9xl">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="relative z-10 max-w-2xl">
+                <span class="bg-rose-400 bg-opacity-40 text-rose-100 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">Sem agulha na coluna!</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-3 leading-tight">Vamos salvar vidas de um jeito 100% descomplicado?</h2>
+                <p class="mt-3 text-rose-100 text-sm sm:text-base leading-relaxed">
+                    Já pensou em doar medula mas ficou com medo de paralisia ou de uma super agulha nas costas? Relaxe! Hoje vamos derrubar esse mito e mostrar que ser herói é muito mais simples do que imagina.
+                </p>
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="#anatomia" class="bg-white text-rose-600 hover:bg-rose-50 px-5 py-2.5 rounded-xl font-bold text-sm shadow-md transition-all-300 flex items-center gap-2">
+                        Desvendar o Mito <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 1: Anatomia Interativa (Mito vs Verdade) -->
+        <section id="anatomia" class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-rose-100 scroll-mt-24">
+            <div class="text-center max-w-xl mx-auto mb-8">
+                <span class="text-xs font-bold text-rose-500 tracking-wider uppercase">Diga adeus ao medo</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold mt-1">🛑 O Grande Mal-Entendido</h3>
+                <p class="text-slate-500 text-sm mt-2">Clique nas estruturas do corpo abaixo para entender, de uma vez por todas, onde fica cada uma delas e por que está 100% seguro.</p>
+            </div>
+
+            <!-- Painel Interativo de Anatomia -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                <!-- Esquerda: Diagrama de seleção interativa -->
+                <div class="md:col-span-5 flex flex-col gap-4">
+                    <button onclick="selectAnatomy('espinhal')" id="btn-espinhal" class="w-full text-left p-4 rounded-2xl border-2 border-slate-100 hover:border-slate-300 bg-slate-50 transition-all-300 focus:outline-none focus:ring-2 focus:ring-slate-300">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-slate-200 text-slate-700 flex items-center justify-center text-lg font-bold">⚡</span>
+                            <div>
+                                <h4 class="font-bold text-slate-800">Medula Espinhal</h4>
+                                <p class="text-xs text-slate-500">Sistema Nervoso / Coluna</p>
+                            </div>
+                        </div>
+                    </button>
+
+                    <button onclick="selectAnatomy('ossea')" id="btn-ossea" class="w-full text-left p-4 rounded-2xl border-2 border-rose-500 bg-rose-50/50 shadow-md shadow-rose-100/50 transition-all-300 focus:outline-none focus:ring-2 focus:ring-rose-300">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-rose-500 text-white flex items-center justify-center text-lg font-bold">🩸</span>
+                            <div>
+                                <h4 class="font-bold text-rose-900">Medula Óssea</h4>
+                                <p class="text-xs text-slate-500">Fábrica do Sangue / Quadril</p>
+                            </div>
+                        </div>
+                    </button>
+                    
+                    <p class="text-xs text-center text-slate-400 italic mt-2">Dica: Selecione acima para alternar as informações à direita!</p>
+                </div>
+
+                <!-- Centro/Direita: Visualizador Dinâmico -->
+                <div class="md:col-span-7 bg-slate-50 rounded-2xl p-6 border border-slate-100 relative min-h-[300px] flex flex-col justify-between">
+                    <div id="anatomy-content">
+                        <!-- Conteúdo injetado via JS -->
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="text-3xl">🩸</span>
+                            <h4 class="text-xl font-bold text-rose-600">Medula Óssea (O Tutano)</h4>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            É um tecido gelatinoso que fica localizado na cavidade interna de vários ossos do nosso corpo, especialmente nos ossos chatos e grandes como o <strong>osso da bacia (quadril)</strong>, o esterno e as costelas.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-600 mb-6">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-emerald-500 mt-1"></i>
+                                <span><strong>O que produz:</strong> Hemácias (glóbulos vermelhos), Leucócitos (glóbulos brancos) e Plaquetas.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-rotate text-rose-500 mt-1"></i>
+                                <span><strong>Regeneração:</strong> Super rápida! Em poucos dias o seu corpo reconstrói tudo.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-shield-halved text-emerald-500 mt-1"></i>
+                                <span><strong>Risco de paralisia:</strong> ZERO! Não há qualquer proximidade física com o sistema nervoso.</span>
+                            </li>
+                        </ul>
+                        <div class="p-3 bg-emerald-50 text-emerald-800 text-xs rounded-xl font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check"></i> É ISSO que doa! É seguro, renovável e salva vidas!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: Cadastro no REDOME (Stepper Interativo) -->
+        <section id="redome" class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-rose-100 scroll-mt-24">
+            <div class="text-center max-w-xl mx-auto mb-8">
+                <span class="text-xs font-bold text-rose-500 tracking-wider uppercase">Passo 1 de 4</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold mt-1">📝 O Cadastro no REDOME</h3>
+                <p class="text-slate-500 text-sm mt-2">O processo para se colocar à disposição e dizer "Eu topo ajudar!" é super prático. Navegue pelos passos abaixo.</p>
+            </div>
+
+            <!-- Componente de Passos (Stepper) -->
+            <div class="relative">
+                <!-- Linha conectora -->
+                <div class="absolute left-4 sm:left-1/2 top-0 bottom-0 w-0.5 bg-rose-100 transform -translate-x-1/2 hidden sm:block"></div>
+
+                <!-- Passos -->
+                <div class="space-y-8 relative">
+                    <!-- Passo 1 -->
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8 justify-between relative">
+                        <div class="w-full sm:w-[45%] text-left sm:text-right order-2 sm:order-1">
+                            <h4 class="font-bold text-lg text-slate-800">1. Vá ao Hemocentro</h4>
+                            <p class="text-sm text-slate-500 mt-1">Procure o Hemocentro mais próximo de sua casa. O cadastro de medula geralmente pode ser feito junto com uma doação de sangue comum!</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-rose-500 text-white font-bold flex items-center justify-center text-sm z-10 order-1 sm:order-2 shadow-md shadow-rose-200">1</div>
+                        <div class="w-full sm:w-[45%] order-3">
+                            <span class="inline-block bg-slate-100 text-slate-600 text-xs px-2.5 py-1 rounded-md font-semibold"><i class="fa-solid fa-map-location-dot mr-1"></i>Hemocentros Regionais</span>
+                        </div>
+                    </div>
+
+                    <!-- Passo 2 -->
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8 justify-between relative">
+                        <div class="w-full sm:w-[45%] order-2 sm:order-3">
+                            <h4 class="font-bold text-lg text-slate-800">2. Requisitos Básicos</h4>
+                            <p class="text-sm text-slate-500 mt-1">Precisa de ter entre 18 e 35 anos, estar em bom estado de saúde geral e não apresentar doenças infecciosas ou ativas graves.</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-rose-500 text-white font-bold flex items-center justify-center text-sm z-10 order-1 shadow-md shadow-rose-200">2</div>
+                        <div class="w-full sm:w-[45%] text-left sm:text-right order-3 sm:order-1">
+                            <span class="inline-block bg-rose-50 text-rose-600 text-xs px-2.5 py-1 rounded-md font-semibold"><i class="fa-solid fa-calendar-check mr-1"></i>Idade: 18 a 35 anos</span>
+                        </div>
+                    </div>
+
+                    <!-- Passo 3 -->
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8 justify-between relative">
+                        <div class="w-full sm:w-[45%] text-left sm:text-right order-2 sm:order-1">
+                            <h4 class="font-bold text-lg text-slate-800">3. Coleta de "Amostrinha"</h4>
+                            <p class="text-sm text-slate-500 mt-1">Será colhido apenas um tubinho de sangue (5ml), igual a um exame de sangue comum. Não dói nada e vai para casa logo depois.</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-rose-500 text-white font-bold flex items-center justify-center text-sm z-10 order-1 sm:order-2 shadow-md shadow-rose-200">3</div>
+                        <div class="w-full sm:w-[45%] order-3">
+                            <span class="inline-block bg-pink-100 text-pink-700 text-xs px-2.5 py-1 rounded-md font-semibold"><i class="fa-solid fa-vial mr-1"></i>Apenas 5ml de sangue</span>
+                        </div>
+                    </div>
+
+                    <!-- Passo 4 -->
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8 justify-between relative">
+                        <div class="w-full sm:w-[45%] order-2 sm:order-3">
+                            <h4 class="font-bold text-lg text-slate-800">4. Mapeamento de DNA (HLA)</h4>
+                            <p class="text-sm text-slate-500 mt-1">Essa amostra vai para o laboratório fazer o teste de histocompatibilidade (HLA), que analisa as características genéticas da sua medula.</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-rose-500 text-white font-bold flex items-center justify-center text-sm z-10 order-1 shadow-md shadow-rose-200">4</div>
+                        <div class="w-full sm:w-[45%] text-left sm:text-right order-3 sm:order-1">
+                            <span class="inline-block bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-md font-semibold"><i class="fa-solid fa-dna mr-1"></i>Exame de Histocompatibilidade</span>
+                        </div>
+                    </div>
+
+                    <!-- Passo 5 -->
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8 justify-between relative">
+                        <div class="w-full sm:w-[45%] text-left sm:text-right order-2 sm:order-1">
+                            <h4 class="font-bold text-lg text-rose-600">5. O Match Premiado! 🥳</h4>
+                            <p class="text-sm text-slate-500 mt-1">Os seus dados ficam seguros no banco nacional do REDOME. Se um dia algum paciente for compatível consigo, a equipa do REDOME entra em contacto imediatamente para a doação.</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-emerald-500 text-white font-bold flex items-center justify-center text-sm z-10 order-1 sm:order-2 shadow-md shadow-emerald-200">5</div>
+                        <div class="w-full sm:w-[45%] order-3">
+                            <div class="inline-block bg-amber-100 text-amber-800 text-xs px-3 py-1.5 rounded-lg font-bold">
+                                <i class="fa-solid fa-triangle-exclamation mr-1"></i>Mantenha os seus contactos atualizados!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: Coleta da Medula (Comparador Interativo de Métodos) -->
+        <section id="coleta" class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-rose-100 scroll-mt-24">
+            <div class="text-center max-w-xl mx-auto mb-8">
+                <span class="text-xs font-bold text-rose-500 tracking-wider uppercase">Passo 2 de 4</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold mt-1">🏥 Como é Feita a Coleta?</h3>
+                <p class="text-slate-500 text-sm mt-2">Se for o "match" perfeito de alguém, existem dois caminhos seguros para doar. Explore e compare os dois métodos.</p>
+            </div>
+
+            <!-- Seleção de Abas de Coleta -->
+            <div class="flex justify-center bg-slate-100 p-1.5 rounded-2xl max-w-md mx-auto mb-8">
+                <button onclick="switchColeta('aferese')" id="tab-aferese" class="flex-1 py-3 text-sm font-bold rounded-xl bg-white text-rose-600 shadow-sm transition-all-300">
+                    Aférese (Pelas Veias)
+                </button>
+                <button onclick="switchColeta('puncao')" id="tab-puncao" class="flex-1 py-3 text-sm font-bold rounded-xl text-slate-600 hover:text-slate-800 transition-all-300">
+                    Punção (Pelo Quadril)
+                </button>
+            </div>
+
+            <!-- Conteúdo das Abas -->
+            <div id="coleta-content" class="bg-slate-50 rounded-2xl p-6 border border-slate-100">
+                <!-- Conteúdo Padrão: Aférese (será alternado via JS) -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-7 space-y-4">
+                        <div class="inline-flex items-center gap-2 bg-rose-100 text-rose-800 text-xs px-3 py-1 rounded-full font-bold uppercase">
+                            <i class="fa-solid fa-code-fork"></i> Método mais comum (90% dos casos)
+                        </div>
+                        <h4 class="text-2xl font-bold text-slate-800">Aférese: Filtragem do Sangue</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Funciona de forma parecida com uma doação de sangue comum, mas usando uma máquina especial que separa as células necessárias.
+                        </p>
+                        <div class="space-y-2.5">
+                            <div class="flex gap-3">
+                                <span class="text-rose-500 font-bold">01.</span>
+                                <p class="text-xs text-slate-600">Toma um medicamento durante 5 dias antes. Este medicamento estimula as suas células-mãe a irem passear no sangue comum.</p>
+                            </div>
+                            <div class="flex gap-3">
+                                <span class="text-rose-500 font-bold">02.</span>
+                                <p class="text-xs text-slate-600">No dia, deita-se numa cadeira confortável. O sangue sai por uma veia do braço, passa por uma máquina que filtra apenas as células que serão doadas, e o restante sangue retorna no outro braço.</p>
+                            </div>
+                            <div class="flex gap-3">
+                                <span class="text-rose-500 font-bold">03.</span>
+                                <p class="text-xs text-slate-600">Dura entre 3 e 4 horas. Pode assistir a um filme, ler ou usar o telemóvel tranquilamente.</p>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-teal-50 rounded-xl border border-teal-100 flex gap-2 items-start text-xs text-teal-800">
+                            <i class="fa-solid fa-smile-beam mt-0.5"></i>
+                            <span><strong>Sensação de dor:</strong> Nula! Apenas a picada comum da agulha nos braços. Não precisa de internamento ou anestesia.</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-5 flex justify-center">
+                        <!-- Representação Ilustrativa de Aférese (SVG) -->
+                        <svg class="w-full max-w-[200px] h-auto animate-float" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="80" fill="#FFE4E6" />
+                            <!-- Máquina -->
+                            <rect x="70" y="60" width="60" height="80" rx="8" fill="#94A3B8" />
+                            <rect x="80" y="70" width="40" height="30" rx="4" fill="#334155" />
+                            <!-- Tubo Vermelho -->
+                            <path d="M50 110 C 70 110, 60 130, 80 130" stroke="#EF4444" stroke-width="4" stroke-linecap="round" />
+                            <path d="M120 130 C 140 130, 130 110, 150 110" stroke="#F43F5E" stroke-width="4" stroke-linecap="round" />
+                            <!-- Detalhes Digitais na Tela -->
+                            <circle cx="90" cy="85" r="4" fill="#10B981" />
+                            <rect x="100" y="82" width="15" height="4" rx="2" fill="#38BDF8" />
+                            <!-- Gotas circulando -->
+                            <circle cx="50" cy="110" r="8" fill="#F43F5E" />
+                            <circle cx="150" cy="110" r="8" fill="#F43F5E" />
+                            <path d="M50 106 L53 111 L47 111 Z" fill="white" />
+                            <path d="M150 106 L153 111 L147 111 Z" fill="white" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: Calculadora de Compatibilidade HLA (NOVA SEÇÃO) -->
+        <section id="compatibilidade" class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-rose-100 scroll-mt-24">
+            <div class="text-center max-w-xl mx-auto mb-8">
+                <span class="text-xs font-bold text-rose-500 tracking-wider uppercase">Passo 3 de 4</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold mt-1">🧬 Calculadora de Compatibilidade HLA</h3>
+                <p class="text-slate-500 text-sm mt-2">Escolha o grau de parentesco para simular as probabilidades de encontrar um "Match" perfeito de DNA e perceba o poder da doação voluntária.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
+                <!-- Configuração da Simulação -->
+                <div class="md:col-span-5 bg-slate-50 rounded-2xl p-6 border border-slate-100 flex flex-col justify-between space-y-4">
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-2">Selecione o Grau de Parentesco:</label>
+                        <select id="calc-relationship" class="w-full p-3 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-rose-500">
+                            <option value="siblings">Irmãos (Mesmo Pai e Mãe) - 25% de Chance</option>
+                            <option value="parents">Pais ou Filhos - 50% (Haploidêntico)</option>
+                            <option value="unrelated">Dador Não-Aparentado (REDOME) - 1 em 100.000</option>
+                        </select>
+                    </div>
+
+                    <div class="p-3.5 bg-rose-50 text-rose-800 rounded-xl text-xs space-y-1.5">
+                        <p class="font-bold"><i class="fa-solid fa-dna mr-1"></i> O que é o HLA?</p>
+                        <p class="leading-relaxed">O HLA é a "impressão digital genética" da sua medula. O sistema imunitário usa-o para reconhecer o que pertence (ou não) ao seu corpo.</p>
+                    </div>
+
+                    <button onclick="runCompatibilityTest()" id="btn-calc-test" class="w-full bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-rose-100 transition-all-300 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Simular Cruzamento HLA
+                    </button>
+                </div>
+
+                <!-- Painel de Resultados do Cruzamento Genético -->
+                <div class="md:col-span-7 bg-slate-900 text-white rounded-2xl p-6 flex flex-col justify-between relative overflow-hidden min-h-[320px]">
+                    <!-- Background luminoso do DNA -->
+                    <div class="absolute -right-16 -bottom-16 opacity-10 text-[10rem] pointer-events-none">
+                        <i class="fa-solid fa-dna"></i>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xs font-bold text-rose-300 uppercase tracking-widest mb-4">Painel de Alinhamento de Alelos</h4>
+                        
+                        <!-- Visualizador de Genes -->
+                        <div class="space-y-4 relative z-10">
+                            <!-- Paciente -->
+                            <div>
+                                <span class="text-xs text-slate-400 block mb-1.5 font-semibold">Marcadores do Paciente (HLA-A, B, DRB1)</span>
+                                <div class="grid grid-cols-6 gap-2">
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700">A*02</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700">A*24</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700">B*15</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700">B*35</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700">DR*11</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700">DR*04</div>
+                                </div>
+                            </div>
+
+                            <!-- Dador -->
+                            <div>
+                                <span class="text-xs text-slate-400 block mb-1.5 font-semibold">Marcadores do Dador Selecionado</span>
+                                <div class="grid grid-cols-6 gap-2" id="donor-alleles-row">
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700 text-slate-500">?</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700 text-slate-500">?</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700 text-slate-500">?</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700 text-slate-500">?</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700 text-slate-500">?</div>
+                                    <div class="bg-slate-800 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-slate-700 text-slate-500">?</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mensagem do Resultado -->
+                    <div id="calc-result-display" class="mt-6 pt-4 border-t border-slate-800 text-slate-300">
+                        <p class="text-sm italic text-slate-400">Configure a simulação à esquerda e clique em "Simular Cruzamento" para obter o resultado genético.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: O Transplante (Infusão Interativa e Minijogo do Homing) -->
+        <section id="transplante" class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-rose-100 scroll-mt-24">
+            <div class="text-center max-w-xl mx-auto mb-8">
+                <span class="text-xs font-bold text-rose-500 tracking-wider uppercase">Passo 4 de 4</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold mt-1">🧬 Como é Feita a Infusão?</h3>
+                <p class="text-slate-500 text-sm mt-2">Muitos imaginam uma cirurgia invasiva no paciente, mas na realidade é como uma transfusão de sangue simples. Experimente o simulador abaixo.</p>
+            </div>
+
+            <!-- Simulador de Homing Interativo -->
+            <div class="bg-slate-900 text-white rounded-2xl p-6 relative overflow-hidden">
+                <div class="absolute top-4 right-4 bg-rose-500/20 text-rose-300 text-[10px] font-bold px-2 py-1 rounded border border-rose-500/30 uppercase tracking-widest">
+                    Simulador Interativo
+                </div>
+                
+                <h4 class="text-lg font-bold text-rose-300 mb-2">Simule o "Homing" da Medula</h4>
+                <p class="text-xs text-slate-300 mb-6 max-w-lg">
+                    Clique no botão para infundir as novas células saudáveis no sangue do paciente. Assista-as a navegar sozinhas até ao osso (efeito <em>Homing</em>) para iniciar uma nova vida.
+                </p>
+
+                <!-- Área da Animação -->
+                <div class="relative bg-slate-950 h-56 rounded-xl border border-slate-800 flex items-center justify-between px-6 sm:px-12 overflow-hidden mb-6">
+                    <!-- Cateter de Infusão (Esquerda) -->
+                    <div class="flex flex-col items-center z-10">
+                        <div class="w-10 h-16 bg-rose-500/80 rounded-b-lg flex flex-col items-center justify-between py-2 relative shadow-lg shadow-rose-500/20">
+                            <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+                            <div class="text-[9px] font-bold text-rose-100">MEDULA</div>
+                            <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+                        </div>
+                        <div class="w-1 h-12 bg-rose-400"></div>
+                        <span class="text-[10px] text-slate-400 mt-1 uppercase font-bold tracking-wider">Cateter Venoso</span>
+                    </div>
+
+                    <!-- Fluxo Sanguíneo (Meio) -->
+                    <div id="blood-vessel" class="absolute inset-y-0 left-24 right-24 flex items-center justify-around pointer-events-none">
+                        <!-- As células geradas via JS vão navegar por aqui -->
+                        <span class="text-xs text-slate-600 tracking-widest uppercase font-mono animate-pulse">Fluxo Sanguíneo</span>
+                    </div>
+
+                    <!-- O Osso de Destino (Direita) -->
+                    <div class="flex flex-col items-center z-10">
+                        <div id="target-bone" class="w-16 h-28 bg-slate-800 rounded-xl border-2 border-slate-700 flex flex-col items-center justify-between py-3 transition-all-300 relative">
+                            <!-- Cabeças do osso nas pontas de maneira conceitual -->
+                            <div class="absolute -top-2 w-12 h-4 bg-slate-800 border-2 border-b-0 border-slate-700 rounded-full"></div>
+                            <div class="absolute -bottom-2 w-12 h-4 bg-slate-800 border-2 border-t-0 border-slate-700 rounded-full"></div>
+                            
+                            <span class="text-[10px] font-bold text-slate-400">OSSO</span>
+                            <div id="bone-cells-count" class="text-xl font-black text-rose-500">0%</div>
+                            <span class="text-[9px] text-center text-slate-500 leading-none px-1">Novas Células</span>
+                        </div>
+                        <span class="text-[10px] text-slate-400 mt-3 uppercase font-bold tracking-wider">Nidação (Homing)</span>
+                    </div>
+                </div>
+
+                <!-- Botões de Ação do Simulador -->
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <button onclick="startInfusion()" id="btn-infundir" class="w-full sm:w-auto bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-white font-bold px-6 py-3 rounded-xl shadow-lg transition-all-300 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-play"></i> Iniciar Infusão (Doar Células)
+                    </button>
+                    <button onclick="resetInfusion()" class="w-full sm:w-auto text-xs text-slate-400 hover:text-white transition-all-300 px-4 py-2 border border-slate-800 hover:border-slate-700 rounded-lg">
+                        <i class="fa-solid fa-arrow-rotate-left mr-1"></i> Resetar Simulação
+                    </button>
+                </div>
+            </div>
+
+            <!-- Lista de Passos Descritivos -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                    <h5 class="font-bold text-slate-800 flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-xs font-bold">1</span>
+                        Preparação do Paciente
+                    </h5>
+                    <p class="text-xs text-slate-500 mt-2">
+                        O receptor passa por quimioterapia para eliminar as células doentes de sua antiga medula, preparando o espaço para a nova.
+                    </p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                    <h5 class="font-bold text-slate-800 flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-xs font-bold">2</span>
+                        Navegação Autônoma
+                    </h5>
+                    <p class="text-xs text-slate-500 mt-2">
+                        Injetadas na veia, as células-mãe viajam sozinhas no sangue e "sabem" exatamente onde estão os ossos (processo chamado de <em>Homing</em>).
+                    </p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                    <h5 class="font-bold text-slate-800 flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-xs font-bold">3</span>
+                        A "Pega" da Medula
+                    </h5>
+                    <p class="text-xs text-slate-500 mt-2">
+                        Em 2 a 3 semanas, as novas células se fixam no interior do osso e começam a produzir sangue 100% saudável. É o renascimento!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 6: Mini-Quiz de Mitos e Verdades -->
+        <section id="quiz" class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-3xl p-6 sm:p-8 shadow-sm border border-amber-100 scroll-mt-24">
+            <div class="text-center max-w-xl mx-auto mb-8">
+                <span class="text-xs font-bold text-amber-600 tracking-wider uppercase"><i class="fa-solid fa-gamepad mr-1"></i> Desafio Rápido</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold mt-1 text-slate-800">Mito ou Verdade? 🤔</h3>
+                <p class="text-slate-600 text-sm mt-2">Prove que você agora é um especialista e está pronto para salvar vidas!</p>
+            </div>
+
+            <!-- Container do Quiz -->
+            <div class="max-w-xl mx-auto bg-white rounded-2xl p-6 shadow-sm border border-amber-100">
+                <!-- Pergunta Atual -->
+                <div id="quiz-question-box">
+                    <div class="flex justify-between items-center mb-4">
+                        <span id="quiz-progress" class="text-xs font-bold text-slate-400">PERGUNTA 1 DE 3</span>
+                        <span id="quiz-score" class="text-xs font-bold text-amber-600">Pontuação: 0</span>
+                    </div>
+                    <h4 id="quiz-question-text" class="text-lg font-bold text-slate-800 mb-6">A medula óssea é retirada de dentro da coluna espinhal?</h4>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <button onclick="checkAnswer(true)" class="p-4 rounded-xl border-2 border-slate-100 hover:border-amber-400 hover:bg-amber-50 font-bold text-slate-700 transition-all-300">
+                            👍 É Verdade
+                        </button>
+                        <button onclick="checkAnswer(false)" class="p-4 rounded-xl border-2 border-slate-100 hover:border-amber-400 hover:bg-amber-50 font-bold text-slate-700 transition-all-300">
+                            👎 É Mito / Mentira
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tela de Resultado Final (Oculta por padrão) -->
+                <div id="quiz-result-box" class="hidden text-center py-6 space-y-4">
+                    <div class="w-16 h-16 bg-amber-100 text-amber-600 rounded-full flex items-center justify-center text-3xl mx-auto">
+                        <i class="fa-solid fa-trophy animate-bounce"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-slate-800">Incrível! Você terminou!</h4>
+                    <p id="quiz-result-text" class="text-sm text-slate-500 max-w-sm mx-auto">Respondeu a todas as perguntas corretamente e agora sabe como funciona a doação de medula.</p>
+                    <button onclick="restartQuiz()" class="bg-amber-500 hover:bg-amber-600 text-white font-bold px-6 py-2.5 rounded-xl text-sm transition-all-300 shadow-md">
+                        Jogar Novamente
+                    </button>
+                </div>
+
+                <!-- Feedback Instantâneo de Resposta -->
+                <div id="quiz-feedback" class="hidden mt-6 p-4 rounded-xl text-xs font-semibold">
+                    <!-- Preenchido via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100 text-center space-y-4">
+            <h4 class="text-2xl font-extrabold text-slate-800">Pronto para dar o primeiro passo?</h4>
+            <p class="text-sm text-slate-500 max-w-lg mx-auto leading-relaxed">
+                Agora que viu que doar medula óssea é incrivelmente seguro, rápido e não machuca a coluna, o que acha de fazer o seu pré-cadastro no REDOME hoje mesmo?
+            </p>
+            <div class="pt-2 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://redome.inca.gov.br/" target="_blank" rel="noopener" class="bg-rose-500 hover:bg-rose-600 text-white font-bold px-6 py-3 rounded-xl text-sm shadow-lg shadow-rose-100 transition-all-300 inline-flex items-center justify-center gap-2">
+                    Acessar Site do REDOME <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button onclick="document.getElementById('redome').scrollIntoView({behavior: 'smooth'})" class="border border-slate-200 hover:bg-slate-50 text-slate-600 font-bold px-6 py-3 rounded-xl text-sm transition-all-300">
+                    Rever Linha do Tempo
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-slate-900 text-slate-400 py-10 border-t border-slate-800 text-center text-sm">
+        <div class="max-w-4xl mx-auto px-4 space-y-4">
+            <div class="flex justify-center items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse"></span>
+                <span class="font-bold text-white tracking-wider uppercase text-xs">A vida corre nas veias</span>
+            </div>
+            <p class="max-w-md mx-auto text-xs text-slate-500">
+                Este é um guia educativo desmistificado, elaborado para aproximar futuros dadores da maravilhosa e segura jornada de doação de medula óssea.
+            </p>
+            <div class="pt-2 border-t border-slate-800 text-xs">
+                &copy; 2026 TMO Descomplicado. Desenvolvido para espalhar amor e curas.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lógica Interativa da Página (JS) -->
+    <script>
+        // ----------------------------------------------------
+        // SEÇÃO 1: Anatomia Interativa (Mito vs Verdade)
+        // ----------------------------------------------------
+        const anatomyData = {
+            espinhal: {
+                title: "Medula Espinhal (O Perigo Falso)",
+                icon: "⚡",
+                colorClass: "text-slate-600",
+                description: "É um feixe de tecido nervoso que desce pela nossa coluna vertebral. Funciona como o 'cabo de fibra óptica principal' do corpo, transmitindo mensagens do cérebro para as pernas e braços.",
+                points: [
+                    { label: "O que ela faz:", desc: "Transmite impulsos de movimento, tato e reflexos." },
+                    { label: "Regeneração:", desc: "Não se regenera facilmente (lesões aqui causam paralisia)." },
+                    { label: "Doação:", desc: "NÃO TEM NADA A VER COM A DOAÇÃO! Ninguém encosta aqui!" }
+                ],
+                warn: "Atenção: Este é o maior motivo de medo das pessoas, mas a doação passa quilómetros longe da sua coluna!",
+                warnClass: "bg-amber-50 text-amber-800"
+            },
+            ossea: {
+                title: "Medula Óssea (O Tutano do Bem)",
+                icon: "🩸",
+                colorClass: "text-rose-600",
+                description: "É um tecido gelatinoso que fica dentro dos ossos longos e chatos do corpo, como as costelas, o osso do peito (esterno) e, principalmente, no osso da bacia (quadril).",
+                points: [
+                    { label: "O que ela faz:", desc: "Fábrica do sangue do corpo, produz glóbulos vermelhos, brancos e plaquetas." },
+                    { label: "Regeneração:", desc: "Altíssima! Em poucos dias o corpo já recuperou tudo." },
+                    { label: "Doação:", desc: "Doa uma pequena porção destas células que se refazem sozinhas." }
+                ],
+                warn: "É ISSO que doa! É seguro, renovável e salva vidas de verdade!",
+                warnClass: "bg-emerald-50 text-emerald-800"
+            }
+        };
+
+        function selectAnatomy(key) {
+            const data = anatomyData[key];
+            const contentDiv = document.getElementById('anatomy-content');
+            
+            // Alterar classes ativas nos botões
+            const btnEspinhal = document.getElementById('btn-espinhal');
+            const btnOssea = document.getElementById('btn-ossea');
+
+            if (key === 'espinhal') {
+                btnEspinhal.className = "w-full text-left p-4 rounded-2xl border-2 border-slate-500 bg-slate-50 shadow-md shadow-slate-200 transition-all-300 focus:outline-none focus:ring-2 focus:ring-slate-300";
+                btnOssea.className = "w-full text-left p-4 rounded-2xl border-2 border-slate-100 hover:border-slate-300 bg-white transition-all-300 focus:outline-none focus:ring-2 focus:ring-slate-300";
+            } else {
+                btnEspinhal.className = "w-full text-left p-4 rounded-2xl border-2 border-slate-100 hover:border-slate-300 bg-white transition-all-300 focus:outline-none focus:ring-2 focus:ring-slate-300";
+                btnOssea.className = "w-full text-left p-4 rounded-2xl border-2 border-rose-500 bg-rose-50/50 shadow-md shadow-rose-100/50 transition-all-300 focus:outline-none focus:ring-2 focus:ring-rose-300";
+            }
+
+            // Transição visual suave para as informações
+            contentDiv.style.opacity = 0;
+            setTimeout(() => {
+                let pointsHTML = '';
+                data.points.forEach(p => {
+                    pointsHTML += `
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-emerald-500 mt-1"></i>
+                            <span><strong>${p.label}</strong> ${p.desc}</span>
+                        </li>
+                    `;
+                });
+
+                contentDiv.innerHTML = `
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="text-3xl">${data.icon}</span>
+                        <h4 class="text-xl font-bold ${data.colorClass}">${data.title}</h4>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">${data.description}</p>
+                    <ul class="space-y-2 text-sm text-slate-600 mb-6">
+                        ${pointsHTML}
+                    </ul>
+                    <div class="p-3 ${data.warnClass} text-xs rounded-xl font-semibold flex items-center gap-2">
+                        <i class="fa-solid fa-circle-info"></i> ${data.warn}
+                    </div>
+                `;
+                contentDiv.style.opacity = 1;
+            }, 150);
+        }
+
+        // ----------------------------------------------------
+        // SEÇÃO 3: Coleta da Medula (Alternar Abas)
+        // ----------------------------------------------------
+        const coletaData = {
+            aferese: `
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-7 space-y-4">
+                        <div class="inline-flex items-center gap-2 bg-rose-100 text-rose-800 text-xs px-3 py-1 rounded-full font-bold uppercase">
+                            <i class="fa-solid fa-code-fork"></i> Método mais comum (90% dos casos)
+                        </div>
+                        <h4 class="text-2xl font-bold text-slate-800">Aférese: Filtragem do Sangue</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Funciona de forma parecida com uma doação de sangue comum, mas usando uma máquina especial que separa as células necessárias.
+                        </p>
+                        <div class="space-y-2.5">
+                            <div class="flex gap-3">
+                                <span class="text-rose-500 font-bold">01.</span>
+                                <p class="text-xs text-slate-600">Toma um medicamento durante 5 dias antes. Este medicamento estimula as suas células-mãe a irem passear no sangue comum.</p>
+                            </div>
+                            <div class="flex gap-3">
+                                <span class="text-rose-500 font-bold">02.</span>
+                                <p class="text-xs text-slate-600">No dia, deita-se numa cadeira confortável. O sangue sai por uma veia do braço, passa por uma máquina que filtra apenas as células que serão doadas, e o restante sangue retorna no outro braço.</p>
+                            </div>
+                            <div class="flex gap-3">
+                                <span class="text-rose-500 font-bold">03.</span>
+                                <p class="text-xs text-slate-600">Dura entre 3 e 4 horas. Pode assistir a um filme, ler ou usar o telemóvel tranquilamente.</p>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-teal-50 rounded-xl border border-teal-100 flex gap-2 items-start text-xs text-teal-800">
+                            <i class="fa-solid fa-smile-beam mt-0.5"></i>
+                            <span><strong>Sensação de dor:</strong> Nula! Apenas a picada comum da agulha nos braços. Não precisa de internamento ou anestesia.</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-5 flex justify-center">
+                        <svg class="w-full max-w-[200px] h-auto animate-float" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="80" fill="#FFE4E6" />
+                            <rect x="70" y="60" width="60" height="80" rx="8" fill="#94A3B8" />
+                            <rect x="80" y="70" width="40" height="30" rx="4" fill="#334155" />
+                            <path d="M50 110 C 70 110, 60 130, 80 130" stroke="#EF4444" stroke-width="4" stroke-linecap="round" />
+                            <path d="M120 130 C 140 130, 130 110, 150 110" stroke="#F43F5E" stroke-width="4" stroke-linecap="round" />
+                            <circle cx="90" cy="85" r="4" fill="#10B981" />
+                            <rect x="100" y="82" width="15" height="4" rx="2" fill="#38BDF8" />
+                            <circle cx="50" cy="110" r="8" fill="#F43F5E" />
+                            <circle cx="150" cy="110" r="8" fill="#F43F5E" />
+                        </svg>
+                    </div>
+                </div>
+            `,
+            puncao: `
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-7 space-y-4">
+                        <div class="inline-flex items-center gap-2 bg-amber-100 text-amber-800 text-xs px-3 py-1 rounded-full font-bold uppercase">
+                            <i class="fa-solid fa-hospital-user"></i> Feito sob anestesia (10% dos casos)
+                        </div>
+                        <h4 class="text-2xl font-bold text-slate-800">Punção: Pelo Osso do Quadril</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            É o método tradicional, muito seguro, realizado em ambiente hospitalar por cirurgiões treinados.
+                        </p>
+                        <div class="space-y-2.5">
+                            <div class="flex gap-3">
+                                <span class="text-amber-500 font-bold">01.</span>
+                                <p class="text-xs text-slate-600">Internação no hospital por apenas 24 horas. É aplicada anestesia peridural ou geral (você dorme e não sente nada).</p>
+                            </div>
+                            <div class="flex gap-3">
+                                <span class="text-amber-500 font-bold">02.</span>
+                                <p class="text-xs text-slate-600">O médico realiza pequenas punções (com agulhas especiais) na bacia para aspirar a quantidade necessária de medula.</p>
+                            </div>
+                            <div class="flex gap-3">
+                                <span class="text-amber-500 font-bold">03.</span>
+                                <p class="text-xs text-slate-600">Você acorda já sem as agulhas. Nos dias seguintes, pode sentir um leve incômodo, como se tivesse levado um 'tombinho de bunda' no gelo.</p>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-teal-50 rounded-xl border border-teal-100 flex gap-2 items-start text-xs text-teal-800">
+                            <i class="fa-solid fa-shield-heart mt-0.5"></i>
+                            <span><strong>Segurança:</strong> O quadril é o osso mais seguro do corpo para esse procedimento. Sem agulhas na coluna, sem nenhum risco de comprometer seus nervos!</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-5 flex justify-center">
+                        <svg class="w-full max-w-[200px] h-auto animate-float" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="80" fill="#FEF3C7" />
+                            <!-- Ícone do Quadril / Osso -->
+                            <path d="M70 80 C 70 60, 130 60, 130 80 C 130 110, 70 110, 70 80 Z" fill="#F59E0B" opacity="0.4" />
+                            <path d="M100 70 L 100 130" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" />
+                            <circle cx="100" cy="100" r="15" fill="#EF4444" />
+                            <!-- Escudo de Proteção -->
+                            <path d="M85 110 L100 125 L115 110 L115 95 L85 95 Z" fill="#10B981" />
+                            <path d="M95 107 L100 112 L110 102" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            `
+        };
+
+        function switchColeta(tab) {
+            const container = document.getElementById('coleta-content');
+            const tabAferese = document.getElementById('tab-aferese');
+            const tabPuncao = document.getElementById('tab-puncao');
+
+            if (tab === 'aferese') {
+                tabAferese.className = "flex-1 py-3 text-sm font-bold rounded-xl bg-white text-rose-600 shadow-sm transition-all-300";
+                tabPuncao.className = "flex-1 py-3 text-sm font-bold rounded-xl text-slate-600 hover:text-slate-800 transition-all-300";
+            } else {
+                tabAferese.className = "flex-1 py-3 text-sm font-bold rounded-xl text-slate-600 hover:text-slate-800 transition-all-300";
+                tabPuncao.className = "flex-1 py-3 text-sm font-bold rounded-xl bg-white text-rose-600 shadow-sm transition-all-300";
+            }
+
+            container.style.opacity = 0;
+            setTimeout(() => {
+                container.innerHTML = coletaData[tab];
+                container.style.opacity = 1;
+            }, 150);
+        }
+
+        // ----------------------------------------------------
+        // SEÇÃO 4: Calculadora de Compatibilidade HLA
+        // ----------------------------------------------------
+        let isTestingCompatibility = false;
+
+        function runCompatibilityTest() {
+            if (isTestingCompatibility) return;
+            isTestingCompatibility = true;
+
+            const relationship = document.getElementById('calc-relationship').value;
+            const btn = document.getElementById('btn-calc-test');
+            const donorRow = document.getElementById('donor-alleles-row');
+            const resultDisplay = document.getElementById('calc-result-display');
+
+            btn.disabled = true;
+            btn.classList.add('opacity-50');
+
+            // DNA base do paciente
+            const patientAlleles = ["A*02", "A*24", "B*15", "B*35", "DR*11", "DR*04"];
+            let donorAlleles = [];
+            let matchCount = 0;
+
+            // Determinar o resultado biológico com base no parentesco
+            if (relationship === "siblings") {
+                // 25% chance de 100% (6/6), senão 50% (3/6) ou 0%
+                const rng = Math.random();
+                if (rng < 0.25) {
+                    donorAlleles = [...patientAlleles];
+                    matchCount = 6;
+                } else if (rng < 0.75) {
+                    // Haploidêntico médio (3 alelos batem)
+                    donorAlleles = ["A*02", "A*01", "B*15", "B*44", "DR*11", "DR*07"];
+                    matchCount = 3;
+                } else {
+                    donorAlleles = ["A*03", "A*01", "B*08", "B*44", "DR*03", "DR*07"];
+                    matchCount = 0;
+                }
+            } else if (relationship === "parents") {
+                // Pais/Filhos herdam sempre exatamente 50% (3/6 marcadores)
+                donorAlleles = ["A*02", "A*03", "B*15", "B*44", "DR*11", "DR*13"];
+                matchCount = 3;
+            } else {
+                // Não-aparentado: Raríssimo encontrar compatibilidade de primeira (0.001%)
+                const isWinner = Math.random() < 0.0001; // Sorte extrema simulada
+                if (isWinner) {
+                    donorAlleles = [...patientAlleles];
+                    matchCount = 6;
+                } else {
+                    // Quase sempre aleatório sem match expressivo
+                    donorAlleles = ["A*11", "A*01", "B*07", "B*51", "DR*15", "DR*08"];
+                    matchCount = 0;
+                }
+            }
+
+            // Animação de "busca" (embaralhar antes de mostrar)
+            let ticks = 0;
+            const interval = setInterval(() => {
+                donorRow.innerHTML = '';
+                for (let i = 0; i < 6; i++) {
+                    const tempVal = Math.random() > 0.5 ? patientAlleles[i] : "XX*" + Math.floor(Math.random() * 90 + 10);
+                    donorRow.innerHTML += `
+                        <div class="bg-amber-600 text-center py-1.5 px-1 rounded text-xs font-mono font-bold border border-amber-500 animate-pulse text-white">
+                            ${tempVal}
+                        </div>
+                    `;
+                }
+
+                ticks++;
+                if (ticks >= 10) {
+                    clearInterval(interval);
+                    showFinalCompatibility(patientAlleles, donorAlleles, matchCount, relationship);
+                }
+            }, 150);
+        }
+
+        function showFinalCompatibility(patient, donor, matches, relationship) {
+            const donorRow = document.getElementById('donor-alleles-row');
+            const resultDisplay = document.getElementById('calc-result-display');
+            const btn = document.getElementById('btn-calc-test');
+
+            donorRow.innerHTML = '';
+            
+            // Renderizar alelos finais com feedback de cor individual
+            for (let i = 0; i < 6; i++) {
+                const isMatch = patient[i] === donor[i];
+                const bgClass = isMatch ? 'bg-emerald-600 border-emerald-500 text-white' : 'bg-rose-950 border-rose-800 text-rose-300';
+                donorRow.innerHTML += `
+                    <div class="${bgClass} text-center py-1.5 px-1 rounded text-xs font-mono font-bold border transition-all duration-300">
+                        ${donor[i]}
+                    </div>
+                `;
+            }
+
+            // Elaborar texto descritivo
+            let title = "";
+            let description = "";
+            let icon = "";
+
+            if (matches === 6) {
+                icon = "🏆";
+                title = "Compatibilidade de 100% (Match Perfeito!)";
+                if (relationship === "siblings") {
+                    description = "Excelente! Entre irmãos do mesmo pai e mãe, a probabilidade de encontrar este match perfeito é de <strong>25% (1 em 4)</strong>. É por aqui que os médicos começam sempre a busca.";
+                } else if (relationship === "unrelated") {
+                    description = "Incrível! Encontrou um dador compatível no REDOME! A probabilidade disso acontecer é de cerca de <strong>1 em 100.000</strong>. É por este motivo que precisamos de milhões de pessoas cadastradas!";
+                }
+            } else if (matches === 3) {
+                icon = "🤝";
+                title = "Compatibilidade Parcial de 50% (Haploidêntico)";
+                description = "Isso acontece sempre entre pais e filhos, e em cerca de 50% dos casos entre irmãos. Hoje em dia, a medicina já consegue realizar transplantes haploidênticos de forma muito segura quando não há dador 100% compatível.";
+            } else {
+                icon = "❌";
+                title = "Incompatível (0% de Match)";
+                if (relationship === "siblings") {
+                    description = "Infelizmente, existe uma probabilidade de <strong>25%</strong> de dois irmãos serem geneticamente diferentes no sistema HLA. Não se preocupe, a busca continua no banco voluntário!";
+                } else {
+                    description = "Como esperado, encontrar um dador compatível na população geral é incrivelmente difícil (<strong>1 em 100.000</strong>). Mas não desanime: é exatamente por isso que cada novo cadastro no REDOME é uma esperança real.";
+                }
+            }
+
+            // Exibir o resultado
+            resultDisplay.innerHTML = `
+                <div class="space-y-2 animate-fade-in">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xl">${icon}</span>
+                        <h5 class="text-base font-bold text-white">${title}</h5>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">${description}</p>
+                    <div class="mt-2 text-[10px] text-slate-400 font-semibold italic">
+                        *Este simulador foca-se nos 3 principais genes clássicos (HLA-A, B e DRB1) que determinam a compatibilidade primária.
+                    </div>
+                </div>
+            `;
+
+            // Resetar botão
+            btn.disabled = false;
+            btn.classList.remove('opacity-50');
+            isTestingCompatibility = false;
+        }
+
+        // ----------------------------------------------------
+        // SEÇÃO 5: Simulador de Homing
+        // ----------------------------------------------------
+        let isInfusing = false;
+        let infusionProgress = 0;
+        let infusionInterval = null;
+
+        function startInfusion() {
+            if (isInfusing) return;
+            isInfusing = true;
+            document.getElementById('btn-infundir').disabled = true;
+            document.getElementById('btn-infundir').classList.add('opacity-50');
+
+            const vessel = document.getElementById('blood-vessel');
+            const boneCount = document.getElementById('bone-cells-count');
+            const boneElement = document.getElementById('target-bone');
+
+            // Criar animação de partículas (células de medula)
+            infusionInterval = setInterval(() => {
+                if (infusionProgress >= 100) {
+                    clearInterval(infusionInterval);
+                    isInfusing = false;
+                    document.getElementById('btn-infundir').disabled = false;
+                    document.getElementById('btn-infundir').classList.remove('opacity-50');
+                    boneElement.classList.add('border-emerald-500', 'bg-emerald-950');
+                    boneElement.classList.remove('border-slate-700', 'bg-slate-800');
+                    return;
+                }
+
+                infusionProgress += 5;
+                boneCount.innerText = infusionProgress + '%';
+
+                // Gerar uma célula visual vermelha correndo
+                const cell = document.createElement('div');
+                cell.className = "absolute w-3.5 h-3.5 bg-rose-500 rounded-full shadow-lg shadow-rose-500/50 transition-all duration-1000 ease-out";
+                cell.style.left = "0px";
+                // Posicionamento de altura aleatório para dar um efeito de fluxo fluido
+                cell.style.top = Math.random() * 80 + 10 + "%";
+                vessel.appendChild(cell);
+
+                // Forçar reflux de CSS e mover a célula para a direita (em direção ao osso)
+                setTimeout(() => {
+                    cell.style.left = "90%";
+                    cell.style.transform = "scale(1.3)";
+                }, 50);
+
+                // Remover a célula após alcançar o destino
+                setTimeout(() => {
+                    cell.remove();
+                    // Pequeno pulso de sucesso no osso
+                    boneElement.classList.add('scale-105');
+                    setTimeout(() => boneElement.classList.remove('scale-105'), 100);
+                }, 1050);
+
+            }, 150);
+        }
+
+        function resetInfusion() {
+            clearInterval(infusionInterval);
+            isInfusing = false;
+            infusionProgress = 0;
+
+            const btn = document.getElementById('btn-infundir');
+            btn.disabled = false;
+            btn.classList.remove('opacity-50');
+
+            document.getElementById('bone-cells-count').innerText = '0%';
+            
+            const boneElement = document.getElementById('target-bone');
+            boneElement.className = "w-16 h-28 bg-slate-800 rounded-xl border-2 border-slate-700 flex flex-col items-center justify-between py-3 transition-all-300 relative";
+            
+            // Limpar eventuais partículas presas
+            document.getElementById('blood-vessel').innerHTML = '<span class="text-xs text-slate-600 tracking-widest uppercase font-mono animate-pulse">Fluxo Sanguíneo</span>';
+        }
+
+        // ----------------------------------------------------
+        // SEÇÃO 6: Mini-Quiz "Mito ou Verdade"
+        // ----------------------------------------------------
+        const quizQuestions = [
+            {
+                text: "A medula óssea é retirada de dentro da coluna espinhal do doador?",
+                correct: false, // MITO
+                explanation: "Exatamente! Isso é um grande MITO! A medula óssea é retirada dos ossos do quadril ou filtrada direto do sangue do braço. Nada a ver com a coluna!"
+            },
+            {
+                text: "Depois de doar, a medula doadora se regenera sozinha em pouco tempo?",
+                correct: true, // VERDADE
+                explanation: "VERDADE! Nosso corpo é uma máquina incrível de produzir vida. Em pouquíssimos dias a medula se regenera 100%!"
+            },
+            {
+                text: "Para se cadastrar como doador, você precisa fazer uma cirurgia no mesmo dia?",
+                correct: false, // MITO
+                explanation: "ISSO É MITO! O cadastro no REDOME exige apenas um exame de sangue comum (5ml) em um hemocentro. Você doa apenas se um dia encontrar alguém 100% compatível!"
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+
+        function updateQuizUI() {
+            const progress = document.getElementById('quiz-progress');
+            const scoreText = document.getElementById('quiz-score');
+            const questionText = document.getElementById('quiz-question-text');
+            const feedback = document.getElementById('quiz-feedback');
+
+            feedback.classList.add('hidden');
+
+            if (currentQuestionIndex < quizQuestions.length) {
+                progress.innerText = `PERGUNTA ${currentQuestionIndex + 1} DE ${quizQuestions.length}`;
+                scoreText.innerText = `Pontuação: ${score}`;
+                questionText.innerText = quizQuestions[currentQuestionIndex].text;
+            } else {
+                // Finalizar Quiz
+                document.getElementById('quiz-question-box').classList.add('hidden');
+                document.getElementById('quiz-result-box').classList.remove('hidden');
+                document.getElementById('quiz-result-text').innerText = `Você acertou ${score} de ${quizQuestions.length} perguntas! Agora espalhe esse conhecimento para que mais pessoas percam o medo e salvem vidas.`;
+            }
+        }
+
+        function checkAnswer(userSelectedTrue) {
+            const currentQuestion = quizQuestions[currentQuestionIndex];
+            const feedback = document.getElementById('quiz-feedback');
+            
+            let isCorrect = (userSelectedTrue === currentQuestion.correct);
+            
+            if (isCorrect) {
+                score++;
+                feedback.className = "mt-6 p-4 rounded-xl text-sm font-semibold bg-emerald-50 text-emerald-800 border border-emerald-100";
+                feedback.innerHTML = `<i class="fa-solid fa-circle-check mr-2"></i><strong>Acertou em cheio!</strong> ${currentQuestion.explanation}`;
+            } else {
+                feedback.className = "mt-6 p-4 rounded-xl text-sm font-semibold bg-rose-50 text-rose-800 border border-rose-100";
+                feedback.innerHTML = `<i class="fa-solid fa-circle-xmark mr-2"></i><strong>Ops, na verdade não!</strong> ${currentQuestion.explanation}`;
+            }
+
+            feedback.classList.remove('hidden');
+
+            // Pausar para o usuário ler a explicação antes de ir à próxima pergunta
+            currentQuestionIndex++;
+            setTimeout(() => {
+                updateQuizUI();
+            }, 4500); // 4.5 segundos para a leitura
+        }
+
+        function restartQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            document.getElementById('quiz-question-box').classList.remove('hidden');
+            document.getElementById('quiz-result-box').classList.add('hidden');
+            updateQuizUI();
+        }
+
+        // Inicializar os estados dinâmicos após carregar
+        window.onload = function() {
+            selectAnatomy('ossea');
+            updateQuizUI();
+        }
+    </script>
+</body>
+</html>
